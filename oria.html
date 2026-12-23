@@ -50,66 +50,53 @@
                     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12663.881683030839!2d-2.3040169479239516!3d37.48502437999025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd654528936f7889%3A0xbeeea44fc4c33fa4!2s04810%20Oria%2C%20Almer%C3%ADa!5e0!3m2!1ses!2ses!4v1797595787413!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </article>
                 
-                <article>
-                    <h3>Formulario</h3>
-                    <form action="#" method="get">
-            <fieldset>
-                <legend>Datos personales</legend>
-            <br>
+                 <article>
+                <h3>Formulario:</h3>
+                <form action="#" method="get">
+		<fieldset>
+		    <legend>Datos personales</legend><br>
+		    <label for="Nombre">Nombre:</label>
+		    <input type="text" id="Nombre" name="Nombre"><br><br>
+		    <label for="Contraseña">Contraseña:</label>
+		    <input type="password" id="Contraseña" password="Contraseña"><br><br>
+		    <fieldset>
+		        <legend>Género:</legend>
+		        <label for="hombre">Hombre</label>
+		        <input type="radio" id="hombre" name="genero" value="hombre">
 
-            <!--Campo de Texto-->
+		        <label for="mujer">Mujer</label>
+		        <input type="radio" id="mujer" name="genero" value="mujer">
 
-                <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre" name="nombre"<br></br>
-                <label for="contraseña">Contraseña:</label>
-                <input type="password" id="contraseña" name="contraseña"><br></br>
+		        <label for="otro">Otro</label>
+		        <input type="radio" id="otro" name="genero" value="otro">
+		    </fieldset><br>
+		    <fieldset>
+		        <legend>Deportes que me gustan:</legend>
+		        <label for="futbol">Fútbol</label>
+		        <input type="checkbox" id="futbol" name="genero" value="futbol">
 
-            </fieldset>
-            <!--Grupo de Botones de Radio-->
-            <fieldset>
-                <legend>Género:</legend>
-                <label for="Hombre">Hombre</label>
-                <input type="radio" id="Hombre" name="Genero" value="Hombre">
-            
-                <label for="Mujer">Mujer</label>
-                <input type="radio" id="Mujer" name="Genero" value="Mujer">
+		        <label for="baloncesto">Baloncesto</label>
+		        <input type="checkbox" id="baloncesto" name="genero" value="baloncesto">
 
-                <label for="Otro">Otro</label>
-                <input type="radio" id="Otro" name="Genero" value="Otro">
-            </fieldset><br>
-            
-            <fieldset>
-                <legend>Deportes que me gustan:</legend>
-                <label for "Futbol">Fútbol</label>
-                <input type="checkbox" id="Futbol" name="Deporte" value="Futbol">
+		        <label for="tenis">Tenis</label>
+		        <input type="checkbox" id="tenis" name="genero" value="tenis">
+		    </fieldset><br>
+		    <label for="estacion">Estación del año favorita:</label>
+		    <select id="estacion" name="estacion">
+		        <option value="otoño">Otoño</option>
+		        <option value="invierno">Invierno</option>
+		        <option value="primavera">Primavera</option>
+		        <option value="verano">Verano</option>
+		    </select><br><br>
+		    
+		    <label for="comentario">Comentario:</label><br>
+		    <textarea id="comentario" rows="6" cols="40"></textarea><br><br>
+		    <button type="submit">Enviar</button>
+		    <button type="reset">Limpiar</button>
+		</fieldset>
+	    </form>
                 
-                <label for "Baloncesto">Baloncesto</label>
-                <input type="checkbox" id="Baloncesto" name="Deporte" value="Baloncesto">
-
-                <label for "Tenis">Tenis</label>
-                <input type="checkbox" id="Tenis" name="Deporte" value="Tenis">
-            </fieldset><br>
-
-            <!--Caja de selección-->
-                <label for="estacion">Estación del año favorita:</label>
-                <select id="estacion" name="fruta">
-                    <option value="primavera">Primavera</option>
-                    <option value="verano">Verano</option>
-                    <option value="otoño">Otoño</option>
-                    <option value="invierno">Invierno</option>
-                </select><br><br>
-
-            <fieldset>
-                <legend>Comentario:</legend>
-                <textarea rows="6" cols="40"></textarea>
-            </fieldset><br>
-
-            <!--Botón de Envío-->
-                <button type="submit">Enviar</button>
-                <button type="reset">Limpiar</button>
-    		</form>
-                </article>
-                
+           </article>
 		    </section>
 	    </main>
 
